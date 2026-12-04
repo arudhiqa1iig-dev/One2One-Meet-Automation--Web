@@ -1,0 +1,23 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+node_modules/
+
+# Saved login sessions (contain live auth tokens)
+playwright/.auth/
+
+# Test run output: archived results and reports
+archive/
+playwright-report/
+test-results/
+blob-report/
+
+# Playwright load tests: credentials and results stay local
+load-tests/playwright/accounts.csv
+load-tests/playwright/results/
+
+# Local editor/OS files and documents
+.vscode/
+desktop.ini
+*.docx
